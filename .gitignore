@@ -1,0 +1,19 @@
+# Dart / Pub
+.dart_tool/
+.packages
+pubspec.lock
+build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Generated HTML packs (keep the curated one in examples/)
+/*.html
