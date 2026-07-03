@@ -128,13 +128,20 @@ print(level.solution)
 
 ## Playable HTML
 
+### ▶ Live demo: https://crispstrobe.github.io/sokoban-generator/
+
+Play a generated pack (difficulties 1–10) right in your browser — no install.
+
 `--html` / `--demo` write a **self-contained** HTML page (no external assets —
 works offline) that plays the levels in a browser: arrow keys / WASD to move,
 **U** to undo, **R** to restart, buttons to switch levels, and a "Solved!"
 message when every box is on a goal.
 
-A sample is included: [`examples/sokoban_pack.html`](examples/sokoban_pack.html)
-(difficulties 1–10).
+> Note: GitHub shows `.html` files as source in the repo view — open the
+> [live demo](https://crispstrobe.github.io/sokoban-generator/) (served via
+> GitHub Pages) to actually play, or download
+> [`examples/sokoban_pack.html`](examples/sokoban_pack.html) and open it
+> locally.
 
 ## Tests
 
